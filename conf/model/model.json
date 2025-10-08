@@ -1,0 +1,145 @@
+{
+    "Doubao-Seed-1.6": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "179aee0b-22a6-4444-8e0c-50f48c6c5349",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250715150048-ccp9n",
+                "base_model_name": "Doubao-Seed-1.6",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Doubao-Seed-1.6-thinking": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250611154806-sqtln",
+                "base_model_name": "Doubao-Seed-1.6-thinking",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Doubao-1.5-thinking-vision-pro": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250519220157-b2gbw",
+                "base_model_name": "Doubao-1.5-thinking-vision-pro",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Doubao-1.5-thinking-pro": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "d7b2c305-4532-44ec-9503-731d7c040811",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250610164858-lt8jv",
+                "base_model_name": "Doubao-1.5-thinking-pro",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Doubao-1.5-pro-32k": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250124164559-wm5fk",
+                "base_model_name": "Doubao-1.5-pro-32k",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Doubao-1.5-lite-32k": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250521165239-4dcm6",
+                "base_model_name": "Doubao-1.5-lite-32k",
+                "max_tokens": 12288
+            }
+        }
+    },
+    "DeepSeek-V3": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250401173135-mmx7p",
+                "base_model_name": "DeepSeek-V3",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "DeepSeek-R1": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "25fa1ce6-8c55-4bd5-9149-a80745339922",
+                "endpoint_host": "https://ark.cn-beijing.volces.com/api/v3",
+                "endpoint_id": "ep-20250530151442-h64n9",
+                "base_model_name": "DeepSeek-R1",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "ByteDance-Seed-1.6-i18n": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "api_key",
+                "api_key": "c829ccb9-eb60-40f5-8d98-46c4ef90d2d5",
+                "endpoint_host": "https://ark-ap-southeast.byteintl.net/api/v3",
+                "endpoint_id": "ep-20250714171034-cjjwm",
+                "base_model_name": "ByteDance-Seed-1.6",
+                "max_tokens": 16384
+            }
+        }
+    },
+    "Ollama-llama3.2": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "",
+                "api_key": "",
+                "endpoint_host": "http://localhost:11434",
+                "endpoint_id": "llama3.2",
+                "base_model_name": "llama3.2",
+                "max_tokens": 4096
+            }
+        }
+    },
+    "Ollama-gemma3-27b": {
+        "provider_name": "volcengine_maas",
+        "model_config": {
+            "volcengine_maas_config": {
+                "auth_method": "",
+                "api_key": "",
+                "endpoint_host": "http://localhost:11434",
+                "endpoint_id": "gemma3:27b",
+                "base_model_name": "gemma3:27b",
+                "max_tokens": 4096
+            }
+        }
+    }
+}

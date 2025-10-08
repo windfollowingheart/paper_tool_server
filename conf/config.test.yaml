@@ -1,0 +1,10 @@
+
+
+
+
+MongoDBConfig:
+  URI: "mongodb://%s:%s@localhost:27017/?authSource=admin&retryWrites=true&directConnection=true"
+  Database: ""
+  Username: "root"
+  Password: "MongoPassword#abc1024"
+  DialTimeout: 10

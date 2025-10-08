@@ -1,0 +1,14 @@
+
+
+MongoDBConfig:
+  URI:         "mongodb://%s:%s@10.37.15.137:27017/?authSource=admin&retryWrites=true&directConnection=true"
+  Username:    "admin"
+  Password:    "123456"
+  Database:    "test"
+  DialTimeout: 10
+  MaxPool:     10
+  MinPool:     10
+
+ThreadPoolConfig:
+  ChannelSize: 100
+  WorkerNum: 10

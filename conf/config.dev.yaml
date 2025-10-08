@@ -1,0 +1,28 @@
+
+
+
+
+MongoDBConfig:
+  URI: "mongodb://localhost:27017/"
+  Database: "paper_agent"
+  Username: ""
+  Password: ""
+  DialTimeout: 10
+
+
+ThreadPoolConfig:
+  ChannelSize: 100
+  WorkerNum: 10
+
+RAGConfig:
+  ChromaDBServerConfig:
+    QueryKnowledgeURL: "http://127.0.0.1:8001/query"
+    AddKnowledgeURL: "http://127.0.0.1:8001/add"
+    ParsePDFURL: "http://127.0.0.1:8001/parse_pdf"
+    SearchArxivURL: "http://127.0.0.1:8001/search_arxiv"
+    DefaultSearchArxivPageNum: 0
+    DefaultSearchArxivPageSize: 10
+    MaxSearchArxivPageSize: 10
+    MinSearchArxivPageSize: 1
+    MaxTopK: 5
+    MinTopK: 1
